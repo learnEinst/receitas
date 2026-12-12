@@ -1,2 +1,2 @@
-pudim.md
+pudim.mdgit
 # ingredientes
