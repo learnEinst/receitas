@@ -1,1 +1,1 @@
-Receitas de Joana
+Receitas de Maria
