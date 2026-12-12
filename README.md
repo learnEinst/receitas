@@ -1,1 +1,1 @@
-Receitas de Daniela
+Receitas de Joana
